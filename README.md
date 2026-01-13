@@ -6,7 +6,8 @@
 
 ### What I'm up to
 
-- 🔧 &nbsp;Building native macOS apps with Swift
+- 🔨 &nbsp;Building **[VoidStack Technologies](https://github.com/VoidStackTechnologies)**
+- 💻 &nbsp;Developing native macOS apps with Swift
 - 🌐 &nbsp;Exploring network security, DNS infrastructure & home lab setups
 - 📜 &nbsp;**Certification:** AWS Certified Developer – Associate
 
